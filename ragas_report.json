@@ -1,0 +1,91 @@
+{
+  "aggregate": {
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.4566111387802888,
+    "context_precision": 0.9291666665814583,
+    "context_recall": 1.0
+  },
+  "num_questions": 20,
+  "failures": [
+    {
+      "question": "",
+      "avg_score": 0.7106,
+      "worst_metric": "answer_relevancy",
+      "score": 0.3422,
+      "diagnosis": "Answer doesn't match question",
+      "suggested_fix": "Improve prompt template"
+    },
+    {
+      "question": "",
+      "avg_score": 0.7393,
+      "worst_metric": "answer_relevancy",
+      "score": 0.3737,
+      "diagnosis": "Answer doesn't match question",
+      "suggested_fix": "Improve prompt template"
+    },
+    {
+      "question": "",
+      "avg_score": 0.7752,
+      "worst_metric": "answer_relevancy",
+      "score": 0.2675,
+      "diagnosis": "Answer doesn't match question",
+      "suggested_fix": "Improve prompt template"
+    },
+    {
+      "question": "",
+      "avg_score": 0.7984,
+      "worst_metric": "answer_relevancy",
+      "score": 0.3602,
+      "diagnosis": "Answer doesn't match question",
+      "suggested_fix": "Improve prompt template"
+    },
+    {
+      "question": "",
+      "avg_score": 0.8164,
+      "worst_metric": "answer_relevancy",
+      "score": 0.2654,
+      "diagnosis": "Answer doesn't match question",
+      "suggested_fix": "Improve prompt template"
+    },
+    {
+      "question": "",
+      "avg_score": 0.8285,
+      "worst_metric": "answer_relevancy",
+      "score": 0.4806,
+      "diagnosis": "Answer doesn't match question",
+      "suggested_fix": "Improve prompt template"
+    },
+    {
+      "question": "",
+      "avg_score": 0.8343,
+      "worst_metric": "answer_relevancy",
+      "score": 0.3371,
+      "diagnosis": "Answer doesn't match question",
+      "suggested_fix": "Improve prompt template"
+    },
+    {
+      "question": "",
+      "avg_score": 0.8469,
+      "worst_metric": "answer_relevancy",
+      "score": 0.3877,
+      "diagnosis": "Answer doesn't match question",
+      "suggested_fix": "Improve prompt template"
+    },
+    {
+      "question": "",
+      "avg_score": 0.8522,
+      "worst_metric": "answer_relevancy",
+      "score": 0.4086,
+      "diagnosis": "Answer doesn't match question",
+      "suggested_fix": "Improve prompt template"
+    },
+    {
+      "question": "",
+      "avg_score": 0.853,
+      "worst_metric": "answer_relevancy",
+      "score": 0.4119,
+      "diagnosis": "Answer doesn't match question",
+      "suggested_fix": "Improve prompt template"
+    }
+  ]
+}

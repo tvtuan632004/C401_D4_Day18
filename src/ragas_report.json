@@ -1,0 +1,91 @@
+{
+  "aggregate": {
+    "faithfulness": 0.9052,
+    "answer_relevancy": 0.769,
+    "context_precision": 0.1149,
+    "context_recall": 0.9774
+  },
+  "num_questions": 20,
+  "failures": [
+    {
+      "question": "Phụ cấp ăn uống công tác nội địa là bao nhiêu?",
+      "avg_score": 0.492,
+      "worst_metric": "context_precision",
+      "score": 0.0476,
+      "diagnosis": "Too many irrelevant chunks",
+      "suggested_fix": "Add reranking or metadata filter"
+    },
+    {
+      "question": "Sự cố P1 khẩn cấp phải xử lý trong bao lâu?",
+      "avg_score": 0.5777,
+      "worst_metric": "context_precision",
+      "score": 0.1027,
+      "diagnosis": "Too many irrelevant chunks",
+      "suggested_fix": "Add reranking or metadata filter"
+    },
+    {
+      "question": "Ngân sách đào tạo cá nhân mỗi năm là bao nhiêu?",
+      "avg_score": 0.6,
+      "worst_metric": "context_precision",
+      "score": 0.1,
+      "diagnosis": "Too many irrelevant chunks",
+      "suggested_fix": "Add reranking or metadata filter"
+    },
+    {
+      "question": "Mật khẩu đăng nhập hệ thống phải thay đổi bao lâu một lần?",
+      "avg_score": 0.6035,
+      "worst_metric": "context_precision",
+      "score": 0.2158,
+      "diagnosis": "Too many irrelevant chunks",
+      "suggested_fix": "Add reranking or metadata filter"
+    },
+    {
+      "question": "VPN công ty sử dụng giao thức gì?",
+      "avg_score": 0.612,
+      "worst_metric": "context_precision",
+      "score": 0.073,
+      "diagnosis": "Too many irrelevant chunks",
+      "suggested_fix": "Add reranking or metadata filter"
+    },
+    {
+      "question": "Tài sản cố định có giá trị từ bao nhiêu trở lên?",
+      "avg_score": 0.6505,
+      "worst_metric": "context_precision",
+      "score": 0.1791,
+      "diagnosis": "Too many irrelevant chunks",
+      "suggested_fix": "Add reranking or metadata filter"
+    },
+    {
+      "question": "Mức bảo lãnh bảo hiểm sức khỏe bổ sung là bao nhiêu?",
+      "avg_score": 0.6571,
+      "worst_metric": "context_precision",
+      "score": 0.1329,
+      "diagnosis": "Too many irrelevant chunks",
+      "suggested_fix": "Add reranking or metadata filter"
+    },
+    {
+      "question": "Dung lượng hộp thư email là bao nhiêu?",
+      "avg_score": 0.6737,
+      "worst_metric": "context_precision",
+      "score": 0.0376,
+      "diagnosis": "Too many irrelevant chunks",
+      "suggested_fix": "Add reranking or metadata filter"
+    },
+    {
+      "question": "Quy trình phê duyệt thanh toán trên 50 triệu như thế nào?",
+      "avg_score": 0.6772,
+      "worst_metric": "context_precision",
+      "score": 0.0559,
+      "diagnosis": "Too many irrelevant chunks",
+      "suggested_fix": "Add reranking or metadata filter"
+    },
+    {
+      "question": "Thuế GTGT kê khai và nộp khi nào?",
+      "avg_score": 0.6848,
+      "worst_metric": "context_precision",
+      "score": 0.0877,
+      "diagnosis": "Too many irrelevant chunks",
+      "suggested_fix": "Add reranking or metadata filter"
+    }
+  ]
+}

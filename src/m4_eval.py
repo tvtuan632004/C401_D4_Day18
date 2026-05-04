@@ -33,6 +33,81 @@ def evaluate_ragas(questions: list[str], answers: list[str],
         from ragas.metrics import faithfulness, answer_relevancy, context_precision, context_recall
         from datasets import Dataset
 
+        # Compatibility shim: some LangChain/OpenAI embeddings expose
+        # `embed_documents`/`embed_texts` but not `embed_query` which
+        # RAGAS (or other libs) expect. If OpenAIEmbeddings exists and
+        # lacks `embed_query`, add thin wrappers that delegate to the
+        # newer API to avoid AttributeError at runtime.
+        try:
+            # Try common import paths for OpenAIEmbeddings
+            from langchain.embeddings.openai import OpenAIEmbeddings as _OAI
+        except Exception:
+            try:
+                from langchain_openai.embeddings.base import OpenAIEmbeddings as _OAI
+            except Exception:
+                _OAI = None
+
+        def _patch_class(cls):
+            if not hasattr(cls, "embed_query"):
+                def _embed_query(self, text: str, **kwargs):
+                    if hasattr(self, "embed_documents"):
+                        return self.embed_documents([text], **kwargs)[0]
+                    if hasattr(self, "embed_texts"):
+                        return list(self.embed_texts([text], **kwargs))[0]
+                    raise AttributeError("No embedding method available to compute single-query embedding")
+
+                async def _aembed_query(self, text: str, **kwargs):
+                    if hasattr(self, "aembed_documents"):
+                        return (await self.aembed_documents([text], **kwargs))[0]
+                    if hasattr(self, "aembed_texts"):
+                        return (await self.aembed_texts([text], **kwargs))[0]
+                    return _embed_query(self, text, **kwargs)
+
+                try:
+                    setattr(cls, "embed_query", _embed_query)
+                    setattr(cls, "aembed_query", _aembed_query)
+                except Exception:
+                    pass
+            # Also ensure batch methods exist (embed_documents / aembed_documents)
+            if not hasattr(cls, "embed_documents"):
+                def _embed_documents(self, texts, **kwargs):
+                    if hasattr(self, "embed_texts"):
+                        return list(self.embed_texts(texts, **kwargs))
+                    if hasattr(self, "embed_query"):
+                        return [self.embed_query(t, **kwargs) for t in texts]
+                    raise AttributeError("No embedding method available to compute document embeddings")
+
+                async def _aembed_documents(self, texts, **kwargs):
+                    if hasattr(self, "aembed_texts"):
+                        return list(await self.aembed_texts(texts, **kwargs))
+                    if hasattr(self, "aembed_query"):
+                        results = []
+                        for t in texts:
+                            results.append(await self.aembed_query(t, **kwargs))
+                        return results
+                    # Fallback to sync wrapper
+                    return _embed_documents(self, texts, **kwargs)
+
+                try:
+                    setattr(cls, "embed_documents", _embed_documents)
+                    setattr(cls, "aembed_documents", _aembed_documents)
+                except Exception:
+                    pass
+
+        # Patch known OpenAIEmbeddings classes if present
+        if _OAI is not None:
+            _patch_class(_OAI)
+
+        # Also scan already-imported modules for other OpenAIEmbeddings definitions
+        import sys, inspect
+        for mod in list(sys.modules.values()):
+            try:
+                for name, obj in getattr(mod, "__dict__", {}).items():
+                    if name == "OpenAIEmbeddings" and inspect.isclass(obj):
+                        _patch_class(obj)
+            except Exception:
+                continue
+
         # Build dataset in RAGAS format
         dataset = Dataset.from_dict({
             "question": questions,
@@ -63,10 +138,12 @@ def evaluate_ragas(questions: list[str], answers: list[str],
             ))
 
         return {
-            "faithfulness": float(result.get("faithfulness", 0.0)),
-            "answer_relevancy": float(result.get("answer_relevancy", 0.0)),
-            "context_precision": float(result.get("context_precision", 0.0)),
-            "context_recall": float(result.get("context_recall", 0.0)),
+            # Some RAGAS result objects don't implement `.get`; compute
+            # aggregates from the DataFrame as a fallback.
+            "faithfulness": float(result.get("faithfulness", 0.0)) if hasattr(result, "get") else float(df["faithfulness"].mean()) if "faithfulness" in df.columns else 0.0,
+            "answer_relevancy": float(result.get("answer_relevancy", 0.0)) if hasattr(result, "get") else float(df["answer_relevancy"].mean()) if "answer_relevancy" in df.columns else 0.0,
+            "context_precision": float(result.get("context_precision", 0.0)) if hasattr(result, "get") else float(df["context_precision"].mean()) if "context_precision" in df.columns else 0.0,
+            "context_recall": float(result.get("context_recall", 0.0)) if hasattr(result, "get") else float(df["context_recall"].mean()) if "context_recall" in df.columns else 0.0,
             "per_question": per_question,
         }
 
