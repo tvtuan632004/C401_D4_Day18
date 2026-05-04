@@ -111,16 +111,26 @@ class DenseSearch:
     def search(self, query: str, top_k: int = DENSE_TOP_K, collection: str = COLLECTION_NAME) -> list[SearchResult]:
         """Search using dense vectors."""
         query_vector = self._get_encoder().encode(query).tolist()
-        hits = self.client.search(
+        response = self.client.query_points(
             collection_name=collection,
-            query_vector=query_vector,
+            query=query_vector,
             limit=top_k,
+            with_payload=True
         )
+
+        # 🔥 handle mọi version
+        if hasattr(response, "points"):
+            hits = response.points
+        elif isinstance(response, tuple):
+            hits = response[0]
+        else:
+            hits = response  # fallback
+
         return [
             SearchResult(
-                text=hit.payload.get("text", ""),
-                score=hit.score,
-                metadata={k: v for k, v in hit.payload.items() if k != "text"},
+                text=hit.payload.get("text", "") if hasattr(hit, "payload") else "",
+                score=getattr(hit, "score", 0),
+                metadata={k: v for k, v in getattr(hit, "payload", {}).items() if k != "text"},
                 method="dense",
             )
             for hit in hits

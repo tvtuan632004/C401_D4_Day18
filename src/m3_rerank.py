@@ -52,10 +52,27 @@ class CrossEncoderReranker:
 
         # Compute scores based on model type
         if self._model_type == "flag":
-            scores = model.compute_score(pairs)
-            # FlagReranker returns a single float for single pair, list for multiple
-            if isinstance(scores, (int, float)):
-                scores = [scores]
+            try:
+                scores = model.compute_score(pairs)
+                # FlagReranker returns a single float for single pair, list for multiple
+                if isinstance(scores, (int, float)):
+                    scores = [scores]
+            except AttributeError as e:
+                # Some tokenizers (e.g., XLMRobertaTokenizer) lack
+                # `prepare_for_model` which FlagReranker expects. Fall
+                # back to a CrossEncoder implementation in that case.
+                if "prepare_for_model" in str(e):
+                    from sentence_transformers import CrossEncoder
+
+                    self._model = CrossEncoder(self.model_name)
+                    self._model_type = "cross_encoder"
+                    scores = self._model.predict(pairs)
+                    if hasattr(scores, "tolist"):
+                        scores = scores.tolist()
+                    if isinstance(scores, (int, float)):
+                        scores = [scores]
+                else:
+                    raise
         else:
             scores = model.predict(pairs)
             if hasattr(scores, 'tolist'):
