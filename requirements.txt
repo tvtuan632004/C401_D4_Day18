@@ -1,0 +1,15 @@
+# Lab 18: Production RAG Pipeline — Dependencies
+python-dotenv>=1.0.0
+underthesea>=6.8.0
+sentence-transformers>=2.2.0
+rank-bm25>=0.2.2
+qdrant-client>=1.7.0
+ragas>=0.1.0
+datasets>=2.14.0
+FlagEmbedding>=1.2.0
+openai>=1.0.0
+pymupdf>=1.23.0
+numpy>=1.24.0
+torch>=2.0.0
+pytest>=7.0.0
+ruff>=0.1.0

@@ -1,3 +1,22 @@
 [
-  {"question": "hihi cả nhà tự tạo testset bằng cơm nhé", "ground_truth": "Không kịp tạo luôn"},
+  {"question": "Nhân viên được nghỉ phép năm bao nhiêu ngày?", "ground_truth": "Nhân viên chính thức được nghỉ phép năm 12 ngày làm việc mỗi năm."},
+  {"question": "Số ngày nghỉ phép tăng thêm theo thâm niên như thế nào?", "ground_truth": "Số ngày nghỉ phép tăng thêm 1 ngày cho mỗi 5 năm thâm niên công tác. Tối đa nhân viên được nghỉ 20 ngày phép năm."},
+  {"question": "Nghỉ phép không lương tối đa bao nhiêu ngày?", "ground_truth": "Nhân viên có thể xin nghỉ phép không lương tối đa 30 ngày mỗi năm."},
+  {"question": "Khi nghỉ ốm cần nộp giấy xác nhận y tế trong bao lâu?", "ground_truth": "Cần nộp giấy xác nhận y tế trong vòng 3 ngày làm việc kể từ ngày trở lại làm việc."},
+  {"question": "Nhân viên nữ được nghỉ thai sản bao lâu?", "ground_truth": "Nhân viên nữ được nghỉ thai sản 6 tháng theo quy định pháp luật."},
+  {"question": "Nhân viên nam được nghỉ bao nhiêu ngày khi vợ sinh con?", "ground_truth": "Nhân viên nam được nghỉ 5 ngày làm việc khi vợ sinh con thường, 7 ngày nếu sinh mổ hoặc sinh con dưới 32 tuần tuổi."},
+  {"question": "Lương được trả vào ngày nào hàng tháng?", "ground_truth": "Lương cơ bản được trả vào ngày 25 hàng tháng qua chuyển khoản ngân hàng."},
+  {"question": "Phụ cấp ăn trưa là bao nhiêu?", "ground_truth": "Phụ cấp ăn trưa 50.000 VNĐ/ngày làm việc thực tế."},
+  {"question": "Mật khẩu đăng nhập hệ thống phải thay đổi bao lâu một lần?", "ground_truth": "Mật khẩu đăng nhập hệ thống phải thay đổi mỗi 90 ngày và đáp ứng các yêu cầu: tối thiểu 12 ký tự, bao gồm chữ hoa, chữ thường, số và ký tự đặc biệt."},
+  {"question": "VPN công ty sử dụng giao thức gì?", "ground_truth": "VPN sử dụng giao thức WireGuard với mã hóa AES-256."},
+  {"question": "Sự cố P1 khẩn cấp phải xử lý trong bao lâu?", "ground_truth": "P1 (Khẩn cấp): Hệ thống sản xuất bị gián đoạn — xử lý trong 1 giờ."},
+  {"question": "Dung lượng hộp thư email là bao nhiêu?", "ground_truth": "Dung lượng hộp thư: 50GB/người."},
+  {"question": "Ngân sách đào tạo cá nhân mỗi năm là bao nhiêu?", "ground_truth": "Ngân sách đào tạo cá nhân: 10 triệu VNĐ/năm cho các khóa học chuyên môn."},
+  {"question": "Mức bảo lãnh bảo hiểm sức khỏe bổ sung là bao nhiêu?", "ground_truth": "Nhân viên được mua bảo hiểm sức khỏe bổ sung PVI với mức bảo lãnh tối đa 50 triệu VNĐ/năm."},
+  {"question": "Quy trình phê duyệt thanh toán trên 50 triệu như thế nào?", "ground_truth": "Trên 50 triệu VNĐ: Tổng Giám đốc phê duyệt."},
+  {"question": "Phụ cấp ăn uống công tác nội địa là bao nhiêu?", "ground_truth": "Phụ cấp ăn uống: 300.000 VNĐ/ngày (nội địa)."},
+  {"question": "Tạm ứng công tác phí tối đa bao nhiêu phần trăm?", "ground_truth": "Nhân viên có thể tạm ứng tối đa 70% chi phí dự kiến cho chuyến công tác."},
+  {"question": "Thời hạn hoàn ứng công tác phí là bao lâu?", "ground_truth": "Hoàn ứng phải thực hiện trong vòng 10 ngày làm việc sau khi kết thúc công tác."},
+  {"question": "Tài sản cố định có giá trị từ bao nhiêu trở lên?", "ground_truth": "Tài sản có giá trị từ 30 triệu VNĐ trở lên được ghi nhận là tài sản cố định và khấu hao theo quy định kế toán."},
+  {"question": "Thuế GTGT kê khai và nộp khi nào?", "ground_truth": "Thuế GTGT: kê khai và nộp hàng tháng trước ngày 20."}
 ]

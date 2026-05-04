@@ -1,4 +1,4 @@
-"""Production RAG Pipeline — Bài tập NHÓM: ghép M1+M2+M3+M4."""
+"""Production RAG Pipeline — Bai tap NHOM: ghep M1+M2+M3+M4."""
 
 import os, sys, time
 
@@ -9,7 +9,22 @@ from src.m2_search import HybridSearch
 from src.m3_rerank import CrossEncoderReranker
 from src.m4_eval import load_test_set, evaluate_ragas, failure_analysis, save_report
 from src.m5_enrichment import enrich_chunks
-from config import RERANK_TOP_K
+from config import RERANK_TOP_K, OPENAI_API_KEY
+
+
+# Latency tracking
+_latency: dict[str, float] = {}
+
+
+def _get_openai_client():
+    """Get OpenAI client if API key is available."""
+    if OPENAI_API_KEY and OPENAI_API_KEY != "sk-placeholder" and len(OPENAI_API_KEY) > 10:
+        try:
+            from openai import OpenAI
+            return OpenAI(api_key=OPENAI_API_KEY)
+        except ImportError:
+            return None
+    return None
 
 
 def build_pipeline():
@@ -19,54 +34,83 @@ def build_pipeline():
     print("=" * 60)
 
     # Step 1: Load & Chunk (M1)
-    print("\n[1/3] Chunking documents...")
+    print("\n[1/4] Chunking documents...")
+    t0 = time.perf_counter()
     docs = load_documents()
     all_chunks = []
     for doc in docs:
         parents, children = chunk_hierarchical(doc["text"], metadata=doc["metadata"])
         for child in children:
             all_chunks.append({"text": child.text, "metadata": {**child.metadata, "parent_id": child.parent_id}})
-    print(f"  {len(all_chunks)} chunks from {len(docs)} documents")
+    _latency["chunking"] = (time.perf_counter() - t0) * 1000
+    print(f"  {len(all_chunks)} chunks from {len(docs)} documents ({_latency['chunking']:.0f}ms)")
 
-    # Step 2: Enrichment (M5)
+    # Step 2: Enrichment (M5) — BONUS
     print("\n[2/4] Enriching chunks (M5)...")
+    t0 = time.perf_counter()
     enriched = enrich_chunks(all_chunks, methods=["contextual", "hyqa", "metadata"])
+    _latency["enrichment"] = (time.perf_counter() - t0) * 1000
     if enriched:
         # Use enriched text for indexing
         all_chunks = [{"text": e.enriched_text, "metadata": e.auto_metadata} for e in enriched]
-        print(f"  Enriched {len(enriched)} chunks")
+        print(f"  Enriched {len(enriched)} chunks ({_latency['enrichment']:.0f}ms)")
     else:
-        print("  ⚠️  M5 not implemented — using raw chunks (fallback)")
+        print("  [WARN] M5 not implemented -- using raw chunks (fallback)")
 
     # Step 3: Index (M2)
     print("\n[3/4] Indexing (BM25 + Dense)...")
+    t0 = time.perf_counter()
     search = HybridSearch()
     search.index(all_chunks)
+    _latency["indexing"] = (time.perf_counter() - t0) * 1000
+    print(f"  Indexed ({_latency['indexing']:.0f}ms)")
 
     # Step 4: Reranker (M3)
     print("\n[4/4] Loading reranker...")
+    t0 = time.perf_counter()
     reranker = CrossEncoderReranker()
+    _latency["reranker_load"] = (time.perf_counter() - t0) * 1000
 
     return search, reranker
 
 
 def run_query(query: str, search: HybridSearch, reranker: CrossEncoderReranker) -> tuple[str, list[str]]:
     """Run single query through pipeline."""
+    # Search
+    t0 = time.perf_counter()
     results = search.search(query)
+    search_time = (time.perf_counter() - t0) * 1000
+
+    # Rerank
+    t0 = time.perf_counter()
     docs = [{"text": r.text, "score": r.score, "metadata": r.metadata} for r in results]
     reranked = reranker.rerank(query, docs, top_k=RERANK_TOP_K)
+    rerank_time = (time.perf_counter() - t0) * 1000
+
     contexts = [r.text for r in reranked] if reranked else [r.text for r in results[:3]]
 
-    # TODO (nhóm): Replace with LLM generation for better scores
-    # from openai import OpenAI
-    # client = OpenAI()
-    # context_str = "\n\n".join(contexts)
-    # resp = client.chat.completions.create(model="gpt-4o-mini", messages=[
-    #     {"role": "system", "content": "Trả lời CHỈ dựa trên context. Nếu không có → nói 'Không tìm thấy.'"},
-    #     {"role": "user", "content": f"Context:\n{context_str}\n\nCâu hỏi: {query}"},
-    # ])
-    # answer = resp.choices[0].message.content
-    answer = contexts[0] if contexts else "Không tìm thấy thông tin."
+    # LLM Generation
+    t0 = time.perf_counter()
+    client = _get_openai_client()
+    if client and contexts:
+        try:
+            context_str = "\n\n".join(contexts)
+            resp = client.chat.completions.create(
+                model="gpt-4o-mini",
+                messages=[
+                    {"role": "system", "content": "Tra loi CHI dua tren context. Neu khong co thong tin -> noi 'Khong tim thay thong tin.'"},
+                    {"role": "user", "content": f"Context:\n{context_str}\n\nCau hoi: {query}"},
+                ],
+                max_tokens=300,
+                temperature=0.1,
+            )
+            answer = resp.choices[0].message.content.strip()
+        except Exception:
+            answer = contexts[0] if contexts else "Khong tim thay thong tin."
+    else:
+        answer = contexts[0] if contexts else "Khong tim thay thong tin."
+    generate_time = (time.perf_counter() - t0) * 1000
+
     return answer, contexts
 
 
@@ -92,10 +136,21 @@ def evaluate_pipeline(search: HybridSearch, reranker: CrossEncoderReranker):
     print("=" * 60)
     for m in ["faithfulness", "answer_relevancy", "context_precision", "context_recall"]:
         s = results.get(m, 0)
-        print(f"  {'✓' if s >= 0.75 else '✗'} {m}: {s:.4f}")
+        status = "[PASS]" if s >= 0.75 else "[FAIL]"
+        print(f"  {status} {m}: {s:.4f}")
 
     failures = failure_analysis(results.get("per_question", []))
     save_report(results, failures)
+
+    # BONUS: Latency breakdown report
+    print("\n" + "=" * 60)
+    print("LATENCY BREAKDOWN")
+    print("=" * 60)
+    for step, ms in _latency.items():
+        print(f"  {step:<20}: {ms:>8.0f} ms")
+    total_latency = sum(_latency.values())
+    print(f"  {'TOTAL':<20}: {total_latency:>8.0f} ms")
+
     return results
 
 
