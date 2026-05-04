@@ -1,8 +1,8 @@
 {
   "aggregate": {
     "faithfulness": 1.0,
-    "answer_relevancy": 0.4566111387802888,
-    "context_precision": 0.9291666665814583,
+    "answer_relevancy": 0.44545075233306414,
+    "context_precision": 0.941666666577083,
     "context_recall": 1.0
   },
   "num_questions": 20,
@@ -17,7 +17,7 @@
     },
     {
       "question": "",
-      "avg_score": 0.7393,
+      "avg_score": 0.7184,
       "worst_metric": "answer_relevancy",
       "score": 0.3737,
       "diagnosis": "Answer doesn't match question",
@@ -33,14 +33,6 @@
     },
     {
       "question": "",
-      "avg_score": 0.7984,
-      "worst_metric": "answer_relevancy",
-      "score": 0.3602,
-      "diagnosis": "Answer doesn't match question",
-      "suggested_fix": "Improve prompt template"
-    },
-    {
-      "question": "",
       "avg_score": 0.8164,
       "worst_metric": "answer_relevancy",
       "score": 0.2654,
@@ -49,17 +41,25 @@
     },
     {
       "question": "",
-      "avg_score": 0.8285,
+      "avg_score": 0.8174,
       "worst_metric": "answer_relevancy",
-      "score": 0.4806,
+      "score": 0.2694,
       "diagnosis": "Answer doesn't match question",
       "suggested_fix": "Improve prompt template"
     },
     {
       "question": "",
-      "avg_score": 0.8343,
+      "avg_score": 0.8312,
       "worst_metric": "answer_relevancy",
-      "score": 0.3371,
+      "score": 0.3246,
+      "diagnosis": "Answer doesn't match question",
+      "suggested_fix": "Improve prompt template"
+    },
+    {
+      "question": "",
+      "avg_score": 0.8465,
+      "worst_metric": "answer_relevancy",
+      "score": 0.3861,
       "diagnosis": "Answer doesn't match question",
       "suggested_fix": "Improve prompt template"
     },
@@ -73,17 +73,17 @@
     },
     {
       "question": "",
-      "avg_score": 0.8522,
+      "avg_score": 0.8475,
       "worst_metric": "answer_relevancy",
-      "score": 0.4086,
+      "score": 0.3899,
       "diagnosis": "Answer doesn't match question",
       "suggested_fix": "Improve prompt template"
     },
     {
       "question": "",
-      "avg_score": 0.853,
+      "avg_score": 0.8522,
       "worst_metric": "answer_relevancy",
-      "score": 0.4119,
+      "score": 0.4086,
       "diagnosis": "Answer doesn't match question",
       "suggested_fix": "Improve prompt template"
     }

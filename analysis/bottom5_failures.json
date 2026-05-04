@@ -1,0 +1,67 @@
+[
+  {
+    "question": "Mật khẩu đăng nhập hệ thống phải thay đổi bao lâu một lần?",
+    "answer": "Mật khẩu đăng nhập hệ thống phải thay đổi mỗi 90 ngày.",
+    "ground_truth": "Mật khẩu đăng nhập hệ thống phải thay đổi mỗi 90 ngày và đáp ứng các yêu cầu: tối thiểu 12 ký tự, bao gồm chữ hoa, chữ thường, số và ký tự đặc biệt.",
+    "relevancy": 0.34375,
+    "context_precision": 0.21621621621621623,
+    "context_recall": 1.0,
+    "contexts": [
+      "Doan van nay nam trong phan \"Bảo mật thông tin\" của tài liệu \"Quy trình và chính sách CNTT\". Nội dung nói về yêu cầu bảo mật thông tin và quy định thay đổi mật khẩu của nhân viên.\n\n# Quy trình và chính sách CNTT\n\n## Bảo mật thông tin\n\nMọi nhân viên phải tuân thủ chính sách bảo mật thông tin của công ty. Mật khẩu đăng nhập hệ thống phải thay đổi mỗi 90 ngày và đáp ứng các yêu cầu: tối thiểu 12 ký tự, bao gồm chữ hoa, chữ thường, số và",
+      "Đoạn văn nằm trong tài liệu \"sample_02.md\" và nói về quy định bảo mật thông tin, cụ thể là việc không chia sẻ mật khẩu và cách xử lý khi nghi ngờ tài khoản bị xâm nhập.\n\nký tự đặc biệt.\n\nNghiêm cấm chia sẻ mật khẩu với bất kỳ ai, kể cả đồng nghiệp và quản lý. Trường hợp nghi ngờ tài khoản bị xâm nhập, nhân viên phải báo ngay cho bộ phận IT Security qua email security@company.vn.\n\n## Kết nối VPN\n\nKhi làm việc từ xa, nhân v",
+      "Đoạn văn này nằm trong tài liệu \"sample_02.md\" và nói về chính sách xử lý yêu cầu trong hệ thống hỗ trợ khách hàng.\n\n: Ảnh hưởng nhiều người dùng — xử lý trong 4 giờ\n- P3 (Trung bình): Ảnh hưởng cá nhân — xử lý trong 1 ngày làm việc\n- P4 (Thấp): Yêu cầu cải tiện — xử lý trong 3 ngày làm việc\n\n## Chính sách email"
+    ]
+  },
+  {
+    "question": "Sự cố P1 khẩn cấp phải xử lý trong bao lâu?",
+    "answer": "Sự cố P1 (Khẩn cấp) phải được xử lý trong 1 giờ.",
+    "ground_truth": "P1 (Khẩn cấp): Hệ thống sản xuất bị gián đoạn — xử lý trong 1 giờ.",
+    "relevancy": 0.4375,
+    "context_precision": 0.11029411764705882,
+    "context_recall": 0.9375,
+    "contexts": [
+      "Doan van này nằm trong tài liệu \"sample_02.md\" và nói về quy trình phản hồi và phân loại mức độ ưu tiên sự cố trong hỗ trợ kỹ thuật.\n\n.vn (phản hồi trong 4 giờ làm việc)\n- Hotline: 1900-xxxx (8h-17h, thứ 2-6)\n- Ticket system: https://helpdesk.company.vn (theo dõi tiến độ xử lý)\n\nPhân loại mức độ ưu tiên sự cố:\n- P1 (Khẩn cấp): Hệ thống sản xuất bị gián đoạn — xử lý trong 1 giờ\n- P2 (Cao)",
+      "Đoạn văn này nằm trong tài liệu \"sample_02.md\" và nói về chính sách xử lý yêu cầu trong hệ thống hỗ trợ khách hàng.\n\n: Ảnh hưởng nhiều người dùng — xử lý trong 4 giờ\n- P3 (Trung bình): Ảnh hưởng cá nhân — xử lý trong 1 ngày làm việc\n- P4 (Thấp): Yêu cầu cải tiện — xử lý trong 3 ngày làm việc\n\n## Chính sách email",
+      "Doan van nằm ở phần quy định về nghỉ phép trong tài liệu.\n\nng ký nghỉ phép trước ít nhất 3 ngày làm việc qua hệ thống HR Portal. Trường hợp nghỉ đột xuất phải thông báo cho quản lý trực tiếp trước 8h sáng ngày nghỉ.\n\nPhép năm chưa sử dụng có thể chuyển sang năm sau tối đa 5 ngày. Các ngày phép còn lại sẽ được than"
+    ]
+  },
+  {
+    "question": "Lương được trả vào ngày nào hàng tháng?",
+    "answer": "Lương được trả vào ngày 25 hàng tháng.",
+    "ground_truth": "Lương cơ bản được trả vào ngày 25 hàng tháng qua chuyển khoản ngân hàng.",
+    "relevancy": 0.4666666666666667,
+    "context_precision": 0.1056338028169014,
+    "context_recall": 1.0,
+    "contexts": [
+      "Đoạn văn này nằm ở phần mô tả chế độ đãi ngộ trong tài liệu và nói về quy định trả lương và tăng lương cho nhân viên.\n\ng cơ bản được trả vào ngày 25 hàng tháng qua chuyển khoản ngân hàng. Phụ cấp ăn trưa 50.000 VNĐ/ngày làm việc thực tế.\n\nNhân viên được xét tăng lương hàng năm vào tháng 4 dựa trên kết quả đánh giá hiệu suất (KPI). Mức tăng lương trung bình từ 8-15% tùy the",
+      "Đoạn văn nằm trong tài liệu \"sample_03.md\" và nói về quy trình phê duyệt và xử lý thanh toán trong công ty.\n\ntriệu VNĐ: Trưởng phòng phê duyệt\n- Từ 5-50 triệu VNĐ: Giám đốc bộ phận phê duyệt\n- Trên 50 triệu VNĐ: Tổng Giám đốc phê duyệt\n\nThanh toán được xử lý vào thứ 3 và thứ 5 hàng tuần. Yêu cầu thanh toán gửi trước 14h sẽ được xử lý trong đợt thanh toán gần nhất",
+      "Doan van này nằm trong tài liệu sample_03.md và nói về nghĩa vụ thuế của công ty theo quy định pháp luật Việt Nam.\n\nCông ty tuân thủ đầy đủ nghĩa vụ thuế theo quy định pháp luật Việt Nam:\n- Thuế GTGT: kê khai và nộp hàng tháng trước ngày 20\n- Thuế TNDN: tạm tính và nộp hàng quý\n- Thuế TNCN: khấu trừ tại nguồn và nộp hàng tháng\n\nNhân viên có thu nhập từ 11 triệu VNĐ/thán"
+    ]
+  },
+  {
+    "question": "Ngân sách đào tạo cá nhân mỗi năm là bao nhiêu?",
+    "answer": "Ngân sách đào tạo cá nhân mỗi năm là 10 triệu VNĐ.",
+    "ground_truth": "Ngân sách đào tạo cá nhân: 10 triệu VNĐ/năm cho các khóa học chuyên môn.",
+    "relevancy": 0.4666666666666667,
+    "context_precision": 0.09146341463414634,
+    "context_recall": 1.0,
+    "contexts": [
+      "Đoạn văn nằm trong tài liệu \"sample_01.md\" và nói về chính sách đào tạo và phát triển nhân viên.\n\nc. Nhân viên có thâm niên từ 3 năm trở lên được khám gói nâng cao.\n\n## Đào tạo và phát triển\n\nNgân sách đào tạo cá nhân: 10 triệu VNĐ/năm cho các khóa học chuyên môn. Nhân viên cần đăng ký và được phê duyệt trước khi tham gia khóa học.\n\nChương trình mentor",
+      "Đoạn văn này nằm ở phần mô tả chế độ đãi ngộ trong tài liệu và nói về quy định trả lương và tăng lương cho nhân viên.\n\ng cơ bản được trả vào ngày 25 hàng tháng qua chuyển khoản ngân hàng. Phụ cấp ăn trưa 50.000 VNĐ/ngày làm việc thực tế.\n\nNhân viên được xét tăng lương hàng năm vào tháng 4 dựa trên kết quả đánh giá hiệu suất (KPI). Mức tăng lương trung bình từ 8-15% tùy the",
+      "Doan van nay nam o phan \"Nghiệm thu và nhập kho\" trong tai lieu sample_03.md, noi ve quy dinh ghi nhan tai san co dinh va bao cao tai chinh.\n\ng\n5. Nghiệm thu và nhập kho\n\nTài sản có giá trị từ 30 triệu VNĐ trở lên được ghi nhận là tài sản cố định và khấu hao theo quy định kế toán.\n\n## Báo cáo tài chính\n\nBáo cáo tài chính quý được lập và nộp cho Ban Giám đốc trước ngày 15 của tháng đầu quý tiếp t"
+    ]
+  },
+  {
+    "question": "VPN công ty sử dụng giao thức gì?",
+    "answer": "VPN công ty sử dụng giao thức WireGuard.",
+    "ground_truth": "VPN sử dụng giao thức WireGuard với mã hóa AES-256.",
+    "relevancy": 0.5,
+    "context_precision": 0.0641025641025641,
+    "context_recall": 1.0,
+    "contexts": [
+      "Doan van nay nam o phan huong dan ve cài đặt VPN cho nhân viên trong tai lieu.\n\niên phải kết nối qua VPN của công ty. VPN sử dụng giao thức WireGuard với mã hóa AES-256. Tài khoản VPN được cấp tự động khi nhân viên vào công ty.\n\nHướng dẫn cài đặt VPN:\n1. Tải phần mềm WireGuard từ trang nội bộ https://vpn.company.vn\n2. Import file cấu",
+      "Đoàn văn này nằm trong phần quy định sử dụng máy tính, đề cập đến yêu cầu sử dụng VPN và xác thực khi truy cập hệ thống nội bộ.\n\nhình (.conf) được gửi qua email\n3. Kết nối và xác thực bằng mã OTP từ ứng dụng Authenticator\n\nVPN bắt buộc khi truy cập các hệ thống nội bộ như ERP, CRM, và cơ sở dữ liệu sản xuất.\n\n## Quy định sử dụng máy tính\n\nMáy tính công ty chỉ được sử dụng cho mục đí",
+      "Đoạn văn nằm trong tài liệu \"sample_02.md\" và nói về quy định bảo mật thông tin, cụ thể là việc không chia sẻ mật khẩu và cách xử lý khi nghi ngờ tài khoản bị xâm nhập.\n\nký tự đặc biệt.\n\nNghiêm cấm chia sẻ mật khẩu với bất kỳ ai, kể cả đồng nghiệp và quản lý. Trường hợp nghi ngờ tài khoản bị xâm nhập, nhân viên phải báo ngay cho bộ phận IT Security qua email security@company.vn.\n\n## Kết nối VPN\n\nKhi làm việc từ xa, nhân v"
+    ]
+  }
+]

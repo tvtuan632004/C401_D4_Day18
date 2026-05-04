@@ -129,6 +129,19 @@ def evaluate_pipeline(search: HybridSearch, reranker: CrossEncoderReranker):
         print(f"  [{i+1}/{len(test_set)}] {item['question'][:50]}...")
 
     print("\n[Eval] Running RAGAS...")
+    # Save evaluation inputs/outputs so we can run offline failure analysis
+    try:
+        import json
+        with open("eval_outputs.json", "w", encoding="utf-8") as f:
+            json.dump({
+                "questions": questions,
+                "answers": answers,
+                "contexts": all_contexts,
+                "ground_truths": ground_truths,
+            }, f, ensure_ascii=False, indent=2)
+    except Exception:
+        pass
+
     results = evaluate_ragas(questions, answers, all_contexts, ground_truths)
 
     print("\n" + "=" * 60)

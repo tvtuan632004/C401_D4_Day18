@@ -1,0 +1,170 @@
+{
+  "questions": [
+    "Nhân viên được nghỉ phép năm bao nhiêu ngày?",
+    "Số ngày nghỉ phép tăng thêm theo thâm niên như thế nào?",
+    "Nghỉ phép không lương tối đa bao nhiêu ngày?",
+    "Khi nghỉ ốm cần nộp giấy xác nhận y tế trong bao lâu?",
+    "Nhân viên nữ được nghỉ thai sản bao lâu?",
+    "Nhân viên nam được nghỉ bao nhiêu ngày khi vợ sinh con?",
+    "Lương được trả vào ngày nào hàng tháng?",
+    "Phụ cấp ăn trưa là bao nhiêu?",
+    "Mật khẩu đăng nhập hệ thống phải thay đổi bao lâu một lần?",
+    "VPN công ty sử dụng giao thức gì?",
+    "Sự cố P1 khẩn cấp phải xử lý trong bao lâu?",
+    "Dung lượng hộp thư email là bao nhiêu?",
+    "Ngân sách đào tạo cá nhân mỗi năm là bao nhiêu?",
+    "Mức bảo lãnh bảo hiểm sức khỏe bổ sung là bao nhiêu?",
+    "Quy trình phê duyệt thanh toán trên 50 triệu như thế nào?",
+    "Phụ cấp ăn uống công tác nội địa là bao nhiêu?",
+    "Tạm ứng công tác phí tối đa bao nhiêu phần trăm?",
+    "Thời hạn hoàn ứng công tác phí là bao lâu?",
+    "Tài sản cố định có giá trị từ bao nhiêu trở lên?",
+    "Thuế GTGT kê khai và nộp khi nào?"
+  ],
+  "answers": [
+    "Nhân viên chính thức được nghỉ phép năm 12 ngày làm việc mỗi năm. Số ngày nghỉ phép có thể tăng thêm 1 ngày cho mỗi 5 năm thâm niên công tác, tối đa là 20 ngày phép năm.",
+    "Số ngày nghỉ phép tăng thêm 1 ngày cho mỗi 5 năm thâm niên công tác. Tối đa nhân viên được nghỉ 20 ngày phép năm.",
+    "Nghỉ phép không lương tối đa 30 ngày mỗi năm.",
+    "Khi nghỉ ốm, cần nộp giấy xác nhận y tế trong vòng 3 ngày làm việc kể từ ngày trở lại làm việc.",
+    "Nhân viên nữ được nghỉ thai sản 6 tháng theo quy định pháp luật.",
+    "Nhân viên nam được nghỉ 5 ngày làm việc khi vợ sinh con thường, 7 ngày nếu sinh mổ hoặc sinh con dưới 32 tuần tuổi.",
+    "Lương được trả vào ngày 25 hàng tháng.",
+    "Phụ cấp ăn trưa là 50.000 VNĐ/ngày làm việc thực tế.",
+    "Mật khẩu đăng nhập hệ thống phải thay đổi mỗi 90 ngày.",
+    "VPN công ty sử dụng giao thức WireGuard.",
+    "Sự cố P1 (Khẩn cấp) phải được xử lý trong 1 giờ.",
+    "Dung lượng hộp thư là 50GB/người.",
+    "Ngân sách đào tạo cá nhân mỗi năm là 10 triệu VNĐ.",
+    "Mức bảo lãnh bảo hiểm sức khỏe bổ sung là 50 triệu VNĐ/năm.",
+    "Quy trình phê duyệt thanh toán trên 50 triệu VNĐ sẽ do Tổng Giám đốc phê duyệt.",
+    "Phụ cấp ăn uống công tác nội địa là 300.000 VNĐ/ngày.",
+    "Tạm ứng công tác phí tối đa là 70% chi phí dự kiến cho chuyến công tác.",
+    "Thời hạn hoàn ứng công tác phí là trong vòng 10 ngày làm việc sau khi kết thúc công tác.",
+    "Tài sản cố định có giá trị từ 30 triệu VNĐ trở lên.",
+    "Thuế GTGT được kê khai và nộp hàng tháng trước ngày 20."
+  ],
+  "contexts": [
+    [
+      "Doan van nằm trong tài liệu \"sample_01.md\" và nói về chính sách nghỉ phép năm cho nhân viên của công ty.\n\n# Sổ tay nhân viên — Chính sách nhân sự\n\n## Nghỉ phép năm\n\nNhân viên chính thức được nghỉ phép năm 12 ngày làm việc mỗi năm. Số ngày nghỉ phép tăng thêm 1 ngày cho mỗi 5 năm thâm niên công tác. Tối đa nhân viên được nghỉ 20 ngày phép năm.\n\nNhân viên cần đă",
+      "Đoạn văn này nằm trong tài liệu \"sample_01.md\" và nói về quy định xin nghỉ phép không lương cho nhân viên.\n\nh toán bằng tiền vào tháng 3 năm sau.\n\n## Nghỉ phép không lương\n\nNhân viên có thể xin nghỉ phép không lương tối đa 30 ngày mỗi năm. Đơn xin nghỉ phải được Giám đốc bộ phận phê duyệt trước ít nhất 7 ngày làm việc.\n\nTrong thời gian nghỉ không lương, nhân viê",
+      "Doan van nằm ở phần quy định về nghỉ phép trong tài liệu.\n\nng ký nghỉ phép trước ít nhất 3 ngày làm việc qua hệ thống HR Portal. Trường hợp nghỉ đột xuất phải thông báo cho quản lý trực tiếp trước 8h sáng ngày nghỉ.\n\nPhép năm chưa sử dụng có thể chuyển sang năm sau tối đa 5 ngày. Các ngày phép còn lại sẽ được than"
+    ],
+    [
+      "Doan van nằm trong tài liệu \"sample_01.md\" và nói về chính sách nghỉ phép năm cho nhân viên của công ty.\n\n# Sổ tay nhân viên — Chính sách nhân sự\n\n## Nghỉ phép năm\n\nNhân viên chính thức được nghỉ phép năm 12 ngày làm việc mỗi năm. Số ngày nghỉ phép tăng thêm 1 ngày cho mỗi 5 năm thâm niên công tác. Tối đa nhân viên được nghỉ 20 ngày phép năm.\n\nNhân viên cần đă",
+      "Doan van nằm ở phần quy định về nghỉ phép trong tài liệu.\n\nng ký nghỉ phép trước ít nhất 3 ngày làm việc qua hệ thống HR Portal. Trường hợp nghỉ đột xuất phải thông báo cho quản lý trực tiếp trước 8h sáng ngày nghỉ.\n\nPhép năm chưa sử dụng có thể chuyển sang năm sau tối đa 5 ngày. Các ngày phép còn lại sẽ được than",
+      "Đoạn văn này nằm trong tài liệu \"sample_01.md\" và nói về quy định xin nghỉ phép không lương cho nhân viên.\n\nh toán bằng tiền vào tháng 3 năm sau.\n\n## Nghỉ phép không lương\n\nNhân viên có thể xin nghỉ phép không lương tối đa 30 ngày mỗi năm. Đơn xin nghỉ phải được Giám đốc bộ phận phê duyệt trước ít nhất 7 ngày làm việc.\n\nTrong thời gian nghỉ không lương, nhân viê"
+    ],
+    [
+      "Đoạn văn này nằm trong tài liệu \"sample_01.md\" và nói về quy định xin nghỉ phép không lương cho nhân viên.\n\nh toán bằng tiền vào tháng 3 năm sau.\n\n## Nghỉ phép không lương\n\nNhân viên có thể xin nghỉ phép không lương tối đa 30 ngày mỗi năm. Đơn xin nghỉ phải được Giám đốc bộ phận phê duyệt trước ít nhất 7 ngày làm việc.\n\nTrong thời gian nghỉ không lương, nhân viê",
+      "Doan van nằm trong tài liệu \"sample_01.md\" và nói về chính sách nghỉ phép năm cho nhân viên của công ty.\n\n# Sổ tay nhân viên — Chính sách nhân sự\n\n## Nghỉ phép năm\n\nNhân viên chính thức được nghỉ phép năm 12 ngày làm việc mỗi năm. Số ngày nghỉ phép tăng thêm 1 ngày cho mỗi 5 năm thâm niên công tác. Tối đa nhân viên được nghỉ 20 ngày phép năm.\n\nNhân viên cần đă",
+      "Doan van nằm ở phần quy định về nghỉ phép trong tài liệu.\n\nng ký nghỉ phép trước ít nhất 3 ngày làm việc qua hệ thống HR Portal. Trường hợp nghỉ đột xuất phải thông báo cho quản lý trực tiếp trước 8h sáng ngày nghỉ.\n\nPhép năm chưa sử dụng có thể chuyển sang năm sau tối đa 5 ngày. Các ngày phép còn lại sẽ được than"
+    ],
+    [
+      "Đoạn văn nằm trong tài liệu \"sample_01.md\" và nói về quy định nghỉ ốm và bảo hiểm xã hội của nhân viên.\n\nn không được hưởng lương và phụ cấp nhưng vẫn được bảo lưu bảo hiểm xã hội nếu thời gian nghỉ dưới 14 ngày liên tục.\n\n## Nghỉ ốm\n\nNhân viên được nghỉ ốm có hưởng bảo hiểm xã hội theo quy định của Luật Bảo hiểm xã hội. Cần nộp giấy xác nhận y tế trong vòng",
+      "Doạn văn nằm trong phần \"Chế độ thai sản\" của tài liệu, nói về quy định nghỉ ốm và chế độ nghỉ thai sản cho nhân viên nữ.\n\n3 ngày làm việc kể từ ngày trở lại làm việc.\n\nTrường hợp nghỉ ốm từ 3 ngày trở lên cần có giấy chứng nhận của bệnh viện hoặc phòng khám được Bộ Y tế cấp phép. Nghỉ ốm 1-2 ngày chỉ cần thông báo cho quản lý.\n\n## Chế độ thai sản\n\nNhân viên nữ được nghỉ thai",
+      "Doan van nằm ở phần quy định về nghỉ phép trong tài liệu.\n\nng ký nghỉ phép trước ít nhất 3 ngày làm việc qua hệ thống HR Portal. Trường hợp nghỉ đột xuất phải thông báo cho quản lý trực tiếp trước 8h sáng ngày nghỉ.\n\nPhép năm chưa sử dụng có thể chuyển sang năm sau tối đa 5 ngày. Các ngày phép còn lại sẽ được than"
+    ],
+    [
+      "Doạn văn nằm trong phần \"Chế độ thai sản\" của tài liệu, nói về quy định nghỉ ốm và chế độ nghỉ thai sản cho nhân viên nữ.\n\n3 ngày làm việc kể từ ngày trở lại làm việc.\n\nTrường hợp nghỉ ốm từ 3 ngày trở lên cần có giấy chứng nhận của bệnh viện hoặc phòng khám được Bộ Y tế cấp phép. Nghỉ ốm 1-2 ngày chỉ cần thông báo cho quản lý.\n\n## Chế độ thai sản\n\nNhân viên nữ được nghỉ thai",
+      "Đoạn văn nằm trong phần \"Chính sách lương\" của tài liệu và nói về chế độ nghỉ thai sản và quyền lợi của nhân viên trong thời gian này.\n\nsản 6 tháng theo quy định pháp luật. Trong thời gian nghỉ thai sản, nhân viên được hưởng chế độ bảo hiểm xã hội.\n\nNhân viên nam được nghỉ 5 ngày làm việc khi vợ sinh con thường, 7 ngày nếu sinh mổ hoặc sinh con dưới 32 tuần tuổi.\n\n## Chính sách lương\n\nLươn",
+      "Đoạn văn nằm trong tài liệu \"sample_01.md\" và nói về quy định nghỉ ốm và bảo hiểm xã hội của nhân viên.\n\nn không được hưởng lương và phụ cấp nhưng vẫn được bảo lưu bảo hiểm xã hội nếu thời gian nghỉ dưới 14 ngày liên tục.\n\n## Nghỉ ốm\n\nNhân viên được nghỉ ốm có hưởng bảo hiểm xã hội theo quy định của Luật Bảo hiểm xã hội. Cần nộp giấy xác nhận y tế trong vòng"
+    ],
+    [
+      "Đoạn văn nằm trong phần \"Chính sách lương\" của tài liệu và nói về chế độ nghỉ thai sản và quyền lợi của nhân viên trong thời gian này.\n\nsản 6 tháng theo quy định pháp luật. Trong thời gian nghỉ thai sản, nhân viên được hưởng chế độ bảo hiểm xã hội.\n\nNhân viên nam được nghỉ 5 ngày làm việc khi vợ sinh con thường, 7 ngày nếu sinh mổ hoặc sinh con dưới 32 tuần tuổi.\n\n## Chính sách lương\n\nLươn",
+      "Doạn văn nằm trong phần \"Chế độ thai sản\" của tài liệu, nói về quy định nghỉ ốm và chế độ nghỉ thai sản cho nhân viên nữ.\n\n3 ngày làm việc kể từ ngày trở lại làm việc.\n\nTrường hợp nghỉ ốm từ 3 ngày trở lên cần có giấy chứng nhận của bệnh viện hoặc phòng khám được Bộ Y tế cấp phép. Nghỉ ốm 1-2 ngày chỉ cần thông báo cho quản lý.\n\n## Chế độ thai sản\n\nNhân viên nữ được nghỉ thai",
+      "Doan van nằm trong tài liệu \"sample_01.md\" và nói về chính sách nghỉ phép năm cho nhân viên của công ty.\n\n# Sổ tay nhân viên — Chính sách nhân sự\n\n## Nghỉ phép năm\n\nNhân viên chính thức được nghỉ phép năm 12 ngày làm việc mỗi năm. Số ngày nghỉ phép tăng thêm 1 ngày cho mỗi 5 năm thâm niên công tác. Tối đa nhân viên được nghỉ 20 ngày phép năm.\n\nNhân viên cần đă"
+    ],
+    [
+      "Đoạn văn này nằm ở phần mô tả chế độ đãi ngộ trong tài liệu và nói về quy định trả lương và tăng lương cho nhân viên.\n\ng cơ bản được trả vào ngày 25 hàng tháng qua chuyển khoản ngân hàng. Phụ cấp ăn trưa 50.000 VNĐ/ngày làm việc thực tế.\n\nNhân viên được xét tăng lương hàng năm vào tháng 4 dựa trên kết quả đánh giá hiệu suất (KPI). Mức tăng lương trung bình từ 8-15% tùy the",
+      "Đoạn văn nằm trong tài liệu \"sample_03.md\" và nói về quy trình phê duyệt và xử lý thanh toán trong công ty.\n\ntriệu VNĐ: Trưởng phòng phê duyệt\n- Từ 5-50 triệu VNĐ: Giám đốc bộ phận phê duyệt\n- Trên 50 triệu VNĐ: Tổng Giám đốc phê duyệt\n\nThanh toán được xử lý vào thứ 3 và thứ 5 hàng tuần. Yêu cầu thanh toán gửi trước 14h sẽ được xử lý trong đợt thanh toán gần nhất",
+      "Doan van này nằm trong tài liệu sample_03.md và nói về nghĩa vụ thuế của công ty theo quy định pháp luật Việt Nam.\n\nCông ty tuân thủ đầy đủ nghĩa vụ thuế theo quy định pháp luật Việt Nam:\n- Thuế GTGT: kê khai và nộp hàng tháng trước ngày 20\n- Thuế TNDN: tạm tính và nộp hàng quý\n- Thuế TNCN: khấu trừ tại nguồn và nộp hàng tháng\n\nNhân viên có thu nhập từ 11 triệu VNĐ/thán"
+    ],
+    [
+      "Đoạn văn này nằm ở phần mô tả chế độ đãi ngộ trong tài liệu và nói về quy định trả lương và tăng lương cho nhân viên.\n\ng cơ bản được trả vào ngày 25 hàng tháng qua chuyển khoản ngân hàng. Phụ cấp ăn trưa 50.000 VNĐ/ngày làm việc thực tế.\n\nNhân viên được xét tăng lương hàng năm vào tháng 4 dựa trên kết quả đánh giá hiệu suất (KPI). Mức tăng lương trung bình từ 8-15% tùy the",
+      "Doan van nằm trong tài liệu \"sample_03.md\" và nói về công tác phí cho nhân viên khi đi công tác.\n\n.\n\n## Công tác phí\n\nNhân viên đi công tác được hỗ trợ:\n- Phụ cấp ăn uống: 300.000 VNĐ/ngày (nội địa), 50 USD/ngày (nước ngoài)\n- Phụ cấp di chuyển: theo hóa đơn thực tế, tối đa taxi/Grab\n- Khách sạn: tối đa 1.500.000 VNĐ/đêm (nội địa), 150 USD/đêm (nước ng",
+      "Đoạn văn nằm trong tài liệu \"sample_03.md\" và nói về quy trình phê duyệt và xử lý thanh toán trong công ty.\n\ntriệu VNĐ: Trưởng phòng phê duyệt\n- Từ 5-50 triệu VNĐ: Giám đốc bộ phận phê duyệt\n- Trên 50 triệu VNĐ: Tổng Giám đốc phê duyệt\n\nThanh toán được xử lý vào thứ 3 và thứ 5 hàng tuần. Yêu cầu thanh toán gửi trước 14h sẽ được xử lý trong đợt thanh toán gần nhất"
+    ],
+    [
+      "Doan van nay nam trong phan \"Bảo mật thông tin\" của tài liệu \"Quy trình và chính sách CNTT\". Nội dung nói về yêu cầu bảo mật thông tin và quy định thay đổi mật khẩu của nhân viên.\n\n# Quy trình và chính sách CNTT\n\n## Bảo mật thông tin\n\nMọi nhân viên phải tuân thủ chính sách bảo mật thông tin của công ty. Mật khẩu đăng nhập hệ thống phải thay đổi mỗi 90 ngày và đáp ứng các yêu cầu: tối thiểu 12 ký tự, bao gồm chữ hoa, chữ thường, số và",
+      "Đoạn văn nằm trong tài liệu \"sample_02.md\" và nói về quy định bảo mật thông tin, cụ thể là việc không chia sẻ mật khẩu và cách xử lý khi nghi ngờ tài khoản bị xâm nhập.\n\nký tự đặc biệt.\n\nNghiêm cấm chia sẻ mật khẩu với bất kỳ ai, kể cả đồng nghiệp và quản lý. Trường hợp nghi ngờ tài khoản bị xâm nhập, nhân viên phải báo ngay cho bộ phận IT Security qua email security@company.vn.\n\n## Kết nối VPN\n\nKhi làm việc từ xa, nhân v",
+      "Đoạn văn này nằm trong tài liệu \"sample_02.md\" và nói về chính sách xử lý yêu cầu trong hệ thống hỗ trợ khách hàng.\n\n: Ảnh hưởng nhiều người dùng — xử lý trong 4 giờ\n- P3 (Trung bình): Ảnh hưởng cá nhân — xử lý trong 1 ngày làm việc\n- P4 (Thấp): Yêu cầu cải tiện — xử lý trong 3 ngày làm việc\n\n## Chính sách email"
+    ],
+    [
+      "Doan van nay nam o phan huong dan ve cài đặt VPN cho nhân viên trong tai lieu.\n\niên phải kết nối qua VPN của công ty. VPN sử dụng giao thức WireGuard với mã hóa AES-256. Tài khoản VPN được cấp tự động khi nhân viên vào công ty.\n\nHướng dẫn cài đặt VPN:\n1. Tải phần mềm WireGuard từ trang nội bộ https://vpn.company.vn\n2. Import file cấu",
+      "Đoàn văn này nằm trong phần quy định sử dụng máy tính, đề cập đến yêu cầu sử dụng VPN và xác thực khi truy cập hệ thống nội bộ.\n\nhình (.conf) được gửi qua email\n3. Kết nối và xác thực bằng mã OTP từ ứng dụng Authenticator\n\nVPN bắt buộc khi truy cập các hệ thống nội bộ như ERP, CRM, và cơ sở dữ liệu sản xuất.\n\n## Quy định sử dụng máy tính\n\nMáy tính công ty chỉ được sử dụng cho mục đí",
+      "Đoạn văn nằm trong tài liệu \"sample_02.md\" và nói về quy định bảo mật thông tin, cụ thể là việc không chia sẻ mật khẩu và cách xử lý khi nghi ngờ tài khoản bị xâm nhập.\n\nký tự đặc biệt.\n\nNghiêm cấm chia sẻ mật khẩu với bất kỳ ai, kể cả đồng nghiệp và quản lý. Trường hợp nghi ngờ tài khoản bị xâm nhập, nhân viên phải báo ngay cho bộ phận IT Security qua email security@company.vn.\n\n## Kết nối VPN\n\nKhi làm việc từ xa, nhân v"
+    ],
+    [
+      "Doan van này nằm trong tài liệu \"sample_02.md\" và nói về quy trình phản hồi và phân loại mức độ ưu tiên sự cố trong hỗ trợ kỹ thuật.\n\n.vn (phản hồi trong 4 giờ làm việc)\n- Hotline: 1900-xxxx (8h-17h, thứ 2-6)\n- Ticket system: https://helpdesk.company.vn (theo dõi tiến độ xử lý)\n\nPhân loại mức độ ưu tiên sự cố:\n- P1 (Khẩn cấp): Hệ thống sản xuất bị gián đoạn — xử lý trong 1 giờ\n- P2 (Cao)",
+      "Đoạn văn này nằm trong tài liệu \"sample_02.md\" và nói về chính sách xử lý yêu cầu trong hệ thống hỗ trợ khách hàng.\n\n: Ảnh hưởng nhiều người dùng — xử lý trong 4 giờ\n- P3 (Trung bình): Ảnh hưởng cá nhân — xử lý trong 1 ngày làm việc\n- P4 (Thấp): Yêu cầu cải tiện — xử lý trong 3 ngày làm việc\n\n## Chính sách email",
+      "Doan van nằm ở phần quy định về nghỉ phép trong tài liệu.\n\nng ký nghỉ phép trước ít nhất 3 ngày làm việc qua hệ thống HR Portal. Trường hợp nghỉ đột xuất phải thông báo cho quản lý trực tiếp trước 8h sáng ngày nghỉ.\n\nPhép năm chưa sử dụng có thể chuyển sang năm sau tối đa 5 ngày. Các ngày phép còn lại sẽ được than"
+    ],
+    [
+      "Doan van nay nam trong tai lieu \"sample_02.md\" va noi ve quy tac su dung email trong co quan.\n\nDung lượng hộp thư: 50GB/người. Email nội bộ sử dụng domain @company.vn qua Google Workspace. Nhân viên được cấp tài khoản email trong ngày đầu tiên làm việc.\n\nQuy tắc gửi email:\n- Không gửi file đính kèm quá 25MB, sử dụng Google Drive link thay thế\n- Bắt",
+      "Doan van nay nam trong phan \"Bảo mật thông tin\" của tài liệu \"Quy trình và chính sách CNTT\". Nội dung nói về yêu cầu bảo mật thông tin và quy định thay đổi mật khẩu của nhân viên.\n\n# Quy trình và chính sách CNTT\n\n## Bảo mật thông tin\n\nMọi nhân viên phải tuân thủ chính sách bảo mật thông tin của công ty. Mật khẩu đăng nhập hệ thống phải thay đổi mỗi 90 ngày và đáp ứng các yêu cầu: tối thiểu 12 ký tự, bao gồm chữ hoa, chữ thường, số và",
+      "Doan van nằm ở phần \"Gửi email\" trong tài liệu liên quan đến quy định quản lý email và phần mềm sử dụng trong công ty.\n\nbuộc BCC khi gửi email cho nhóm trên 20 người\n- Email chứa thông tin mật phải được mã hóa bằng tính năng Confidential Mode\n\n## Phần mềm và License\n\nCông ty cung cấp license cho các phần mềm sau:\n- Microsoft 365 (Word, Excel, PowerPoint, Teams)\n- Adobe Crea"
+    ],
+    [
+      "Đoạn văn nằm trong tài liệu \"sample_01.md\" và nói về chính sách đào tạo và phát triển nhân viên.\n\nc. Nhân viên có thâm niên từ 3 năm trở lên được khám gói nâng cao.\n\n## Đào tạo và phát triển\n\nNgân sách đào tạo cá nhân: 10 triệu VNĐ/năm cho các khóa học chuyên môn. Nhân viên cần đăng ký và được phê duyệt trước khi tham gia khóa học.\n\nChương trình mentor",
+      "Đoạn văn này nằm ở phần mô tả chế độ đãi ngộ trong tài liệu và nói về quy định trả lương và tăng lương cho nhân viên.\n\ng cơ bản được trả vào ngày 25 hàng tháng qua chuyển khoản ngân hàng. Phụ cấp ăn trưa 50.000 VNĐ/ngày làm việc thực tế.\n\nNhân viên được xét tăng lương hàng năm vào tháng 4 dựa trên kết quả đánh giá hiệu suất (KPI). Mức tăng lương trung bình từ 8-15% tùy the",
+      "Doan van nay nam o phan \"Nghiệm thu và nhập kho\" trong tai lieu sample_03.md, noi ve quy dinh ghi nhan tai san co dinh va bao cao tai chinh.\n\ng\n5. Nghiệm thu và nhập kho\n\nTài sản có giá trị từ 30 triệu VNĐ trở lên được ghi nhận là tài sản cố định và khấu hao theo quy định kế toán.\n\n## Báo cáo tài chính\n\nBáo cáo tài chính quý được lập và nộp cho Ban Giám đốc trước ngày 15 của tháng đầu quý tiếp t"
+    ],
+    [
+      "Đoạn văn nằm ở phần mô tả quyền lợi và phúc lợi cho nhân viên trong tài liệu.\n\nCông ty đóng đầy đủ bảo hiểm xã hội, bảo hiểm y tế và bảo hiểm thất nghiệp theo quy định. Ngoài ra, nhân viên được mua bảo hiểm sức khỏe bổ sung PVI với mức bảo lãnh tối đa 50 triệu VNĐ/năm.\n\nChương trình khám sức khỏe định kỳ 1 lần/năm tại bệnh viện Vinme",
+      "Đoạn văn nằm trong tài liệu \"sample_01.md\" và nói về chính sách đào tạo và phát triển nhân viên.\n\nc. Nhân viên có thâm niên từ 3 năm trở lên được khám gói nâng cao.\n\n## Đào tạo và phát triển\n\nNgân sách đào tạo cá nhân: 10 triệu VNĐ/năm cho các khóa học chuyên môn. Nhân viên cần đăng ký và được phê duyệt trước khi tham gia khóa học.\n\nChương trình mentor",
+      "Đoạn văn này nằm ở phần mô tả chế độ đãi ngộ trong tài liệu và nói về quy định trả lương và tăng lương cho nhân viên.\n\ng cơ bản được trả vào ngày 25 hàng tháng qua chuyển khoản ngân hàng. Phụ cấp ăn trưa 50.000 VNĐ/ngày làm việc thực tế.\n\nNhân viên được xét tăng lương hàng năm vào tháng 4 dựa trên kết quả đánh giá hiệu suất (KPI). Mức tăng lương trung bình từ 8-15% tùy the"
+    ],
+    [
+      "Đoạn văn nằm trong tài liệu \"sample_03.md\" và nói về quy trình phê duyệt và xử lý thanh toán trong công ty.\n\ntriệu VNĐ: Trưởng phòng phê duyệt\n- Từ 5-50 triệu VNĐ: Giám đốc bộ phận phê duyệt\n- Trên 50 triệu VNĐ: Tổng Giám đốc phê duyệt\n\nThanh toán được xử lý vào thứ 3 và thứ 5 hàng tuần. Yêu cầu thanh toán gửi trước 14h sẽ được xử lý trong đợt thanh toán gần nhất",
+      "Doan van nằm ở phần \"Quy trình thanh toán\" trong tài liệu, nói về các yêu cầu liên quan đến chứng từ và quy trình phê duyệt thanh toán trong tài chính và kế toán.\n\n# Quy trình tài chính và kế toán\n\n## Quy trình thanh toán\n\nMọi khoản thanh toán phải có đầy đủ chứng từ hợp lệ. Hóa đơn VAT phải được gửi về phòng kế toán trong vòng 5 ngày làm việc kể từ ngày phát sinh giao dịch.\n\nQuy trình phê duyệt thanh toán:\n- Dưới 5",
+      "Đoạn văn nằm ở phần mô tả quyền lợi và phúc lợi cho nhân viên trong tài liệu.\n\nCông ty đóng đầy đủ bảo hiểm xã hội, bảo hiểm y tế và bảo hiểm thất nghiệp theo quy định. Ngoài ra, nhân viên được mua bảo hiểm sức khỏe bổ sung PVI với mức bảo lãnh tối đa 50 triệu VNĐ/năm.\n\nChương trình khám sức khỏe định kỳ 1 lần/năm tại bệnh viện Vinme"
+    ],
+    [
+      "Doan van nằm trong tài liệu \"sample_03.md\" và nói về công tác phí cho nhân viên khi đi công tác.\n\n.\n\n## Công tác phí\n\nNhân viên đi công tác được hỗ trợ:\n- Phụ cấp ăn uống: 300.000 VNĐ/ngày (nội địa), 50 USD/ngày (nước ngoài)\n- Phụ cấp di chuyển: theo hóa đơn thực tế, tối đa taxi/Grab\n- Khách sạn: tối đa 1.500.000 VNĐ/đêm (nội địa), 150 USD/đêm (nước ng",
+      "Đoạn văn này nằm ở phần mô tả chế độ đãi ngộ trong tài liệu và nói về quy định trả lương và tăng lương cho nhân viên.\n\ng cơ bản được trả vào ngày 25 hàng tháng qua chuyển khoản ngân hàng. Phụ cấp ăn trưa 50.000 VNĐ/ngày làm việc thực tế.\n\nNhân viên được xét tăng lương hàng năm vào tháng 4 dựa trên kết quả đánh giá hiệu suất (KPI). Mức tăng lương trung bình từ 8-15% tùy the",
+      "Doan van nay nam trong tai lieu \"sample_03.md\" va noi ve quy định tạm ứng và hoàn ứng chi phí cho chuyến công tác của nhân viên.\n\nNhân viên có thể tạm ứng tối đa 70% chi phí dự kiến cho chuyến công tác. Đơn tạm ứng cần nộp trước ít nhất 3 ngày làm việc.\n\nHoàn ứng phải thực hiện trong vòng 10 ngày làm việc sau khi kết thúc công tác. Quá thời hạn hoàn ứng, khoản tạm ứng sẽ bị trừ vào l"
+    ],
+    [
+      "Doan van nay nam trong tai lieu \"sample_03.md\" va noi ve quy định tạm ứng và hoàn ứng chi phí cho chuyến công tác của nhân viên.\n\nNhân viên có thể tạm ứng tối đa 70% chi phí dự kiến cho chuyến công tác. Đơn tạm ứng cần nộp trước ít nhất 3 ngày làm việc.\n\nHoàn ứng phải thực hiện trong vòng 10 ngày làm việc sau khi kết thúc công tác. Quá thời hạn hoàn ứng, khoản tạm ứng sẽ bị trừ vào l",
+      "Doan van nằm trong tài liệu \"sample_03.md\" và nói về công tác phí cho nhân viên khi đi công tác.\n\n.\n\n## Công tác phí\n\nNhân viên đi công tác được hỗ trợ:\n- Phụ cấp ăn uống: 300.000 VNĐ/ngày (nội địa), 50 USD/ngày (nước ngoài)\n- Phụ cấp di chuyển: theo hóa đơn thực tế, tối đa taxi/Grab\n- Khách sạn: tối đa 1.500.000 VNĐ/đêm (nội địa), 150 USD/đêm (nước ng",
+      "Đoạn văn này nằm trong tài liệu \"sample_03.md\" và nói về quy định liên quan đến việc đi lại và chi phí công tác cho nhân viên trong một tổ chức.\n\noài)\n\nVé máy bay hạng phổ thông cho nhân viên cấp chuyên viên. Hạng thương gia cho cấp Giám đốc trở lên hoặc chuyến bay trên 5 giờ.\n\nBáo cáo công tác phí phải nộp trong vòng 7 ngày sau khi kết thúc chuyến công tác kèm đầy đủ hóa đơn chứng từ.\n\n## Tạm ứng"
+    ],
+    [
+      "Doan van nay nam trong tai lieu \"sample_03.md\" va noi ve quy định tạm ứng và hoàn ứng chi phí cho chuyến công tác của nhân viên.\n\nNhân viên có thể tạm ứng tối đa 70% chi phí dự kiến cho chuyến công tác. Đơn tạm ứng cần nộp trước ít nhất 3 ngày làm việc.\n\nHoàn ứng phải thực hiện trong vòng 10 ngày làm việc sau khi kết thúc công tác. Quá thời hạn hoàn ứng, khoản tạm ứng sẽ bị trừ vào l",
+      "Đoạn văn này nằm trong tài liệu \"sample_03.md\" và nói về quy định liên quan đến việc đi lại và chi phí công tác cho nhân viên trong một tổ chức.\n\noài)\n\nVé máy bay hạng phổ thông cho nhân viên cấp chuyên viên. Hạng thương gia cho cấp Giám đốc trở lên hoặc chuyến bay trên 5 giờ.\n\nBáo cáo công tác phí phải nộp trong vòng 7 ngày sau khi kết thúc chuyến công tác kèm đầy đủ hóa đơn chứng từ.\n\n## Tạm ứng",
+      "Doan van nằm trong tài liệu \"sample_03.md\" và nói về công tác phí cho nhân viên khi đi công tác.\n\n.\n\n## Công tác phí\n\nNhân viên đi công tác được hỗ trợ:\n- Phụ cấp ăn uống: 300.000 VNĐ/ngày (nội địa), 50 USD/ngày (nước ngoài)\n- Phụ cấp di chuyển: theo hóa đơn thực tế, tối đa taxi/Grab\n- Khách sạn: tối đa 1.500.000 VNĐ/đêm (nội địa), 150 USD/đêm (nước ng"
+    ],
+    [
+      "Doan van nay nam o phan \"Nghiệm thu và nhập kho\" trong tai lieu sample_03.md, noi ve quy dinh ghi nhan tai san co dinh va bao cao tai chinh.\n\ng\n5. Nghiệm thu và nhập kho\n\nTài sản có giá trị từ 30 triệu VNĐ trở lên được ghi nhận là tài sản cố định và khấu hao theo quy định kế toán.\n\n## Báo cáo tài chính\n\nBáo cáo tài chính quý được lập và nộp cho Ban Giám đốc trước ngày 15 của tháng đầu quý tiếp t",
+      "Đoạn văn nằm trong tài liệu \"sample_03.md\" và nói về quy trình phê duyệt và xử lý thanh toán trong công ty.\n\ntriệu VNĐ: Trưởng phòng phê duyệt\n- Từ 5-50 triệu VNĐ: Giám đốc bộ phận phê duyệt\n- Trên 50 triệu VNĐ: Tổng Giám đốc phê duyệt\n\nThanh toán được xử lý vào thứ 3 và thứ 5 hàng tuần. Yêu cầu thanh toán gửi trước 14h sẽ được xử lý trong đợt thanh toán gần nhất",
+      "Doạn văn nằm trong tài liệu \"sample_03.md\" và nói về quy trình mua sắm tài sản cố định.\n\nương tháng tiếp theo.\n\n## Mua sắm tài sản\n\nQuy trình mua sắm tài sản cố định:\n1. Bộ phận có nhu cầu lập đề xuất mua sắm\n2. Phòng Mua hàng thu thập báo giá từ ít nhất 3 nhà cung cấp\n3. Hội đồng mua sắm đánh giá và chọn nhà cung cấp\n4. Ký hợp đồng và đặt hàn"
+    ],
+    [
+      "Doan van này nằm trong tài liệu sample_03.md và nói về nghĩa vụ thuế của công ty theo quy định pháp luật Việt Nam.\n\nCông ty tuân thủ đầy đủ nghĩa vụ thuế theo quy định pháp luật Việt Nam:\n- Thuế GTGT: kê khai và nộp hàng tháng trước ngày 20\n- Thuế TNDN: tạm tính và nộp hàng quý\n- Thuế TNCN: khấu trừ tại nguồn và nộp hàng tháng\n\nNhân viên có thu nhập từ 11 triệu VNĐ/thán",
+      "Đoạn văn nằm ở phần quy định về thuế trong tài liệu và nói về nghĩa vụ đóng thuế thu nhập cá nhân của nhân viên.\n\ng trở lên phải đóng thuế thu nhập cá nhân. Công ty hỗ trợ kê khai thuế hàng năm cho nhân viên.",
+      "Doan van nay nam o phan \"Nghiệm thu và nhập kho\" trong tai lieu sample_03.md, noi ve quy dinh ghi nhan tai san co dinh va bao cao tai chinh.\n\ng\n5. Nghiệm thu và nhập kho\n\nTài sản có giá trị từ 30 triệu VNĐ trở lên được ghi nhận là tài sản cố định và khấu hao theo quy định kế toán.\n\n## Báo cáo tài chính\n\nBáo cáo tài chính quý được lập và nộp cho Ban Giám đốc trước ngày 15 của tháng đầu quý tiếp t"
+    ]
+  ],
+  "ground_truths": [
+    "Nhân viên chính thức được nghỉ phép năm 12 ngày làm việc mỗi năm.",
+    "Số ngày nghỉ phép tăng thêm 1 ngày cho mỗi 5 năm thâm niên công tác. Tối đa nhân viên được nghỉ 20 ngày phép năm.",
+    "Nhân viên có thể xin nghỉ phép không lương tối đa 30 ngày mỗi năm.",
+    "Cần nộp giấy xác nhận y tế trong vòng 3 ngày làm việc kể từ ngày trở lại làm việc.",
+    "Nhân viên nữ được nghỉ thai sản 6 tháng theo quy định pháp luật.",
+    "Nhân viên nam được nghỉ 5 ngày làm việc khi vợ sinh con thường, 7 ngày nếu sinh mổ hoặc sinh con dưới 32 tuần tuổi.",
+    "Lương cơ bản được trả vào ngày 25 hàng tháng qua chuyển khoản ngân hàng.",
+    "Phụ cấp ăn trưa 50.000 VNĐ/ngày làm việc thực tế.",
+    "Mật khẩu đăng nhập hệ thống phải thay đổi mỗi 90 ngày và đáp ứng các yêu cầu: tối thiểu 12 ký tự, bao gồm chữ hoa, chữ thường, số và ký tự đặc biệt.",
+    "VPN sử dụng giao thức WireGuard với mã hóa AES-256.",
+    "P1 (Khẩn cấp): Hệ thống sản xuất bị gián đoạn — xử lý trong 1 giờ.",
+    "Dung lượng hộp thư: 50GB/người.",
+    "Ngân sách đào tạo cá nhân: 10 triệu VNĐ/năm cho các khóa học chuyên môn.",
+    "Nhân viên được mua bảo hiểm sức khỏe bổ sung PVI với mức bảo lãnh tối đa 50 triệu VNĐ/năm.",
+    "Trên 50 triệu VNĐ: Tổng Giám đốc phê duyệt.",
+    "Phụ cấp ăn uống: 300.000 VNĐ/ngày (nội địa).",
+    "Nhân viên có thể tạm ứng tối đa 70% chi phí dự kiến cho chuyến công tác.",
+    "Hoàn ứng phải thực hiện trong vòng 10 ngày làm việc sau khi kết thúc công tác.",
+    "Tài sản có giá trị từ 30 triệu VNĐ trở lên được ghi nhận là tài sản cố định và khấu hao theo quy định kế toán.",
+    "Thuế GTGT: kê khai và nộp hàng tháng trước ngày 20."
+  ]
+}
